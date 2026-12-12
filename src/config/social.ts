@@ -4,7 +4,7 @@
  * ─────────────────────────────────────────────────────────────────────────────
  */
 export const SOCIAL = {
-  email: "reginepaclibae13@gmail.com",
+  email: "reginepaclibar13@gmail.com",
   linkedin: "https://www.linkedin.com/in/reginepaclibar",
 } as const;
 
